@@ -1,8 +1,0 @@
-build
-node_modules
-test
-npm-debug.log
-.jshintignore
-.jshintrc
-.gitignore
-.travis.yml
