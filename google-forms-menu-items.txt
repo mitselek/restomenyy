@@ -1,0 +1,82 @@
+MENU ITEMS FOR GOOGLE FORMS
+============================
+
+Format 1: Name with Price
+--------------------------
+Greek Salad - €7.50
+Caesar Salad - €8.00
+Soup of the Day - €5.50
+Grilled Salmon - €18.00
+Beef Stroganoff - €16.50
+Chicken Kiev - €14.00
+Vegetarian Pasta - €12.00
+Tiramisu - €6.00
+Cheesecake - €6.50
+Ice Cream - €4.50
+Soft Drink - €3.00
+Coffee - €3.50
+Tea - €2.50
+Juice - €4.00
+
+
+Format 2: Name Only (for one selector)
+---------------------------------------
+Greek Salad
+Caesar Salad
+Soup of the Day
+Grilled Salmon
+Beef Stroganoff
+Chicken Kiev
+Vegetarian Pasta
+Tiramisu
+Cheesecake
+Ice Cream
+Soft Drink
+Coffee
+Tea
+Juice
+
+
+Format 3: By Category (for multiple choice/dropdown)
+-----------------------------------------------------
+
+STARTERS:
+Greek Salad - €7.50
+Caesar Salad - €8.00
+Soup of the Day - €5.50
+
+MAIN COURSES:
+Grilled Salmon - €18.00
+Beef Stroganoff - €16.50
+Chicken Kiev - €14.00
+Vegetarian Pasta - €12.00
+
+DESSERTS:
+Tiramisu - €6.00
+Cheesecake - €6.50
+Ice Cream - €4.50
+
+BEVERAGES:
+Soft Drink - €3.00
+Coffee - €3.50
+Tea - €2.50
+Juice - €4.00
+
+
+Format 4: CSV Format (for bulk import if supported)
+----------------------------------------------------
+Name,Price,Category
+Greek Salad,7.50,Starters
+Caesar Salad,8.00,Starters
+Soup of the Day,5.50,Starters
+Grilled Salmon,18.00,Main Courses
+Beef Stroganoff,16.50,Main Courses
+Chicken Kiev,14.00,Main Courses
+Vegetarian Pasta,12.00,Main Courses
+Tiramisu,6.00,Desserts
+Cheesecake,6.50,Desserts
+Ice Cream,4.50,Desserts
+Soft Drink,3.00,Beverages
+Coffee,3.50,Beverages
+Tea,2.50,Beverages
+Juice,4.00,Beverages
